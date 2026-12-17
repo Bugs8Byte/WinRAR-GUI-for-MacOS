@@ -1,4 +1,4 @@
-# WinRAR GUI for macOS (`winrar-rs`)
+# WinRAR GUI for macOS
 
 A WinRAR GUI for macOS written in Rust (`egui`/`eframe` + native macOS menu bar via `muda`), designed to recreate the Windows WinRAR program, interface, and workflow on Mac rather than act as a standalone archive manager.
 
