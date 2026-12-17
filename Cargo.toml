@@ -1,0 +1,31 @@
+[package]
+name = "winrar-rs"
+version = "1.3.7"
+edition = "2021"
+description = "WinRAR 7.x style GUI front-end for the RARLAB rar/unrar CLI (macOS)"
+
+[dependencies]
+eframe = { version = "0.29", default-features = false, features = ["default_fonts", "glow", "wayland", "x11"] }
+egui_extras = { version = "0.29", features = ["image", "file"] }
+image = { version = "0.25", default-features = false, features = ["png", "ico"] }
+muda = "0.15"
+rfd = "0.15"
+ab_glyph = "0.2"
+unicode-bidi = "0.3"
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+
+[profile.release]
+lto = true
+opt-level = 3
+strip = true
+
+# `cargo install cargo-bundle && cargo bundle --release` produces WinRAR.app,
+# which gives the macOS menu bar the proper "WinRAR" application name.
+[package.metadata.bundle]
+name = "WinRAR"
+identifier = "com.example.winrar-rs"
+short_description = "WinRAR for macOS (Rust)"
+category = "public.app-category.utilities"
+# Put the official `rar` and `unrar` binaries here to ship them inside the .app
+# (Contents/Resources); the app also searches /usr/local/bin, /opt/homebrew/bin, ~/rar and $PATH.
+# resources = ["bin/rar", "bin/unrar"]
