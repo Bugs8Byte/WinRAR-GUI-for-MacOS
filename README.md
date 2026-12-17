@@ -1,6 +1,6 @@
 # WinRAR GUI for macOS
 
-A WinRAR GUI for macOS written in Rust (`egui`/`eframe` + native macOS menu bar via `muda`), designed to recreate the Windows WinRAR program, interface, and workflow on Mac rather than act as a standalone archive manager.
+A WinRAR GUI for macOS written in Rust (`egui`/`eframe` + native macOS menu bar via `muda`), designed to recreate the Windows WinRAR program, interface, and workflow on MacOs.
 
 Archive operations are powered by RARLAB's official `rar` and `unrar` CLI binaries, alongside macOS's built-in `bsdtar` for reading and extracting formats such as ZIP, 7z, TAR, GZ, BZ2, XZ, and ISO.
 
